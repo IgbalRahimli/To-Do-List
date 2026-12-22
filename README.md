@@ -1,5 +1,6 @@
-# To-Do-List-with-DB
-Client-side To-Do list web application built with HTML, CSS, and JavaScript with some related data. This project isn't done fully yet. backend API integration to connect the frontend directly to the MySQL database is planned for future.
+# To-Do-List
+Full-stack To-Do list web application built with PHP, MySQL (PDO), HTML, CSS, and JavaScript. Interface inspired by Microsoft To Do and organizes its backend logic into simple PHP classes. Tasks can be created, updated, searched, filtered, sorted, exported to CSV, and visualized in reports using Chart.js.
 
-* To run the frontend:  
-Open `Form.html` or `TaskTable.html` directly in any web browser
+* Link for the web-application:
+https://igbal.alwaysdata.net/backend_project/Form.php
+
