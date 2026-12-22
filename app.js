@@ -64,6 +64,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     }]
                 },
                 options: {
+                    animation: false,
                     responsive: true,
                     plugins: {
                         legend: {
